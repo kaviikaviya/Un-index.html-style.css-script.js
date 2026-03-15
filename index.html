@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>QR Code Generator</h1>
+
+    <label for="inputText">Enter text or URL</label>
+    <input id="inputText" type="text" placeholder="https://example.com" />
+
+    <button id="generateBtn">Generate QR Code</button>
+
+    <div class="qr-preview" aria-live="polite">
+      <p class="hint">Your QR code will appear here.</p>
+      <img id="qrImage" alt="Generated QR Code" />
+    </div>
+
+    <p class="footer">Powered by <a href="https://api.qrserver.com" target="_blank" rel="noreferrer">api.qrserver.com</a></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
